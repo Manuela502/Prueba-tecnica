@@ -1,10 +1,45 @@
 :root {
-    --color-bg: #0D121C;
-    --color-surface: #1C2333;
-    --color-footer: #1E293B;
-    --color-accent: #D6F98A;
-    --color-text: #FFFFFF;
-    --color-footer: #8A93A6;
-    --color-bg: #0D121C;
-    --color-surface: #FF6B6B;
+  --color-bg: #0D121C;
+  --color-surface: #1C2333;
+  --color-footer: #1E293B;
+  --color-accent: #D6F98A;
+  --color-text: #FFFFFF;
+  --color-muted: #8A93A6;
+  --color-on-accent: #0D121C;
+  --color-error: #FF6B6B;
+
+  --bs-body-font-family: 'Inter', sans-serif;
+  --bs-body-bg: var(--color-bg);
+  --bs-body-color: var(--color-text);
+  --bs-warning: var(--color-accent);
+  --bs-warning-rgb: 214, 249, 138;
+  --bs-border-radius-pill: 999px;
+}
+
+body {
+  font-family: var(--bs-body-font-family);
+}
+
+.btn-warning,
+.btn-outline-warning:hover {
+  color: var(--color-on-accent);
+}
+
+.card,
+#about img {
+  background-color: var(--color-surface);
+  
+}
+
+footer {
+  background-color: var(--color-footer);
+}
+
+section p,
+footer a {
+  color: var(--color-muted);
+}
+
+input[type="email"]:invalid {
+  border-color: var(--color-error);
 }
